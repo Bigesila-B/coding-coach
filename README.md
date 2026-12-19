@@ -1,8 +1,10 @@
 # Coding Coach · 编程陪练
 
-**简体中文** · [English](./README.en.md)
+Coding Coach 是一款让你边写代码边学编程的 Codex 技能。完成开发任务后，它会用一张小图讲清这次改动中的一个知识点，帮你在下一次遇到类似问题时知道从哪儿下手。
 
-让 Codex 做完手头的开发任务后，顺带用一张小图讲清一个知识点。下次遇到类似问题，你也能看出该从哪里改。
+Coding Coach is a Codex skill that helps you learn as you code. After a task, it uses a small diagram to explain one idea from the code change and shows where you can use it again.
+
+**简体中文** · [Read the full guide in English](./README.en.md)
 
 ## 看看效果
 
